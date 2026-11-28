@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Sobre a marca</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ÍCONES (usados com <use href="#nome">) -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite">
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+
+
+<!-- CABEÇALHO -->
+<div class="topo">
+
+    <header class="header container">
+
+        <button class="botao-menu" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="icone"><use href="#i-menu"/></svg>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+
+        <nav class="navbar">
+            <a href="index.html#favoritos">Favoritos</a>
+            <a href="produtos.html">Todos os produtos</a>
+            <a href="rotina.html">Etapas da rotina</a>
+            <a href="index.html#tipos-de-pele">Tipos de pele</a>
+            <a href="index.html#marcas">Marcas</a>
+            <a href="marca.html" class="destaque">Sobre a marca</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="produtos.html#busca" aria-label="Pesquisar"><svg class="icone"><use href="#i-lupa"/></svg></a>        </div>
+
+    </header>
+
+</div>
+
+
+<main>
+
+<!-- NOSSA HISTÓRIA -->
+<section class="container historia">
+
+    <h1>Nossa história</h1>
+
+    <p>A VELORA nasceu de uma dúvida bem comum: por onde começar a cuidar da pele?</p>
+
+    <p>A gente via vídeos sobre skincare coreano, anotava nomes de produtos e ficava com vontade
+       de testar. Na hora de procurar, vinham os problemas. Cada marca estava em um lugar diferente,
+       as informações eram confusas e nem sempre dava para saber se o produto era original.</p>
+
+    <p>Foi aí que surgiu a ideia: criar um espaço que reunisse os produtos mais queridos da K-Beauty
+       e do skincare, de um jeito simples de entender. Um lugar onde quem está começando se sinta
+       tão à vontade quanto quem já tem uma rotina completa.</p>
+
+    <h2>Por que criamos a VELORA</h2>
+
+    <p>Porque cuidar da pele não precisa ser complicado. Não é preciso ter dez produtos na prateleira
+       nem seguir todas as tendências. O importante é conhecer a sua pele e escolher o que faz sentido
+       para ela.</p>
+
+    <p>Queremos ajudar nessa escolha, mostrando as opções com clareza para que cada pessoa monte a
+       própria rotina, no seu tempo.</p>
+
+</section>
+
+
+<!-- NO QUE ACREDITAMOS -->
+<section class="container">
+
+    <div class="titulo-linha">
+        <h2>No que acreditamos</h2>
+    </div>
+    <p class="subtitulo">Três ideias que guiam a VELORA.</p>
+
+    <div class="valores">
+        <div>
+            <h3>Confiança</h3>
+            <p>Trabalhar com produtos originais e informar com sinceridade.</p>
+        </div>
+        <div>
+            <h3>Simplicidade</h3>
+            <p>Explicar o skincare com palavras que todo mundo entende.</p>
+        </div>
+        <div>
+            <h3>Cuidado para cada pele</h3>
+            <p>Respeitar que cada pele é diferente e tem as próprias necessidades.</p>
+        </div>
+    </div>
+
+    <a href="produtos.html" class="botao-produtos">Conheça os produtos</a>
+
+</section>
+
+</main>
+
+
+<!-- RODAPÉ -->
+<footer class="rodape" id="rodape">
+
+    <div class="container rodape-grade">
+
+        <div class="newsletter">
+            <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+        </div>
+
+        <div>
+            <h4>Marcas</h4>
+            <a href="produtos.html?marca=medicube">Medicube</a>
+            <a href="produtos.html?marca=centella">Centella</a>
+            <a href="produtos.html?marca=laneige">Laneige</a>
+            <a href="produtos.html?marca=kokeshi">Kokeshi</a>
+        </div>
+
+        <div>
+            <h4>No site</h4>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Todos os produtos</a>
+            <a href="rotina.html">Etapas da rotina</a>
+            <a href="marca.html">Sobre a marca</a>
+        </div>
+
+    </div>
+
+
+    <p class="marca-dagua" aria-hidden="true">velora</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

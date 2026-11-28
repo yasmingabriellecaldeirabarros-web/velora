@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Produtos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ÍCONES (usados com <use href="#nome">) -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite">
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+
+
+<!-- CABEÇALHO -->
+<div class="topo">
+
+    <header class="header container">
+
+        <button class="botao-menu" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="icone"><use href="#i-menu"/></svg>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+
+        <nav class="navbar">
+            <a href="index.html#favoritos">Favoritos</a>
+            <a href="produtos.html" class="destaque">Todos os produtos</a>
+            <a href="rotina.html">Etapas da rotina</a>
+            <a href="index.html#tipos-de-pele">Tipos de pele</a>
+            <a href="index.html#marcas">Marcas</a>
+            <a href="marca.html">Sobre a marca</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="#busca" aria-label="Pesquisar"><svg class="icone"><use href="#i-lupa"/></svg></a>        </div>
+
+    </header>
+
+</div>
+
+
+<main>
+
+<section class="container pagina-produtos">
+
+    <div class="titulo-linha">
+        <h2>Todos os produtos</h2>
+    </div>
+    <p class="subtitulo">Pesquise pelo nome ou escolha uma marca.</p>
+
+    <!-- PESQUISA E FILTROS -->
+    <div class="busca">
+        <svg class="icone"><use href="#i-lupa"/></svg>
+        <input type="search" id="busca" placeholder="Pesquisar produto" aria-label="Pesquisar produto">
+    </div>
+
+    <div class="abas filtros">
+        <button class="ativo" data-marca="todos">Todos</button>
+        <button data-marca="medicube">Medicube</button>
+        <button data-marca="centella">Centella</button>
+        <button data-marca="laneige">Laneige</button>
+        <button data-marca="kokeshi">Kokeshi</button>
+    </div>
+
+    <p class="aviso-vazio" hidden>Nenhum produto encontrado.</p>
+
+    <!-- LISTA DE PRODUTOS -->
+    <div class="grade-produtos">
+
+        <!-- Medicube -->
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img src="imagens/medicube7.webp" alt="Medicube PDRN Pink Peptide Serum"></div>
+            <div class="card-info">
+                <h3>Medicube PDRN Pink Peptide Serum</h3>
+                <p class="preco">R$ 189,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img src="imagens/medicube1.webp" alt="Medicube Zero Pore Pad"></div>
+            <div class="card-info">
+                <h3>Medicube Zero Pore Pad</h3>
+                <p class="preco">R$ 159,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img src="imagens/medicube6.webp" alt="Medicube Zero Pore One Day Cream"></div>
+            <div class="card-info">
+                <h3>Medicube Zero Pore One Day Cream</h3>
+                <p class="preco">R$ 169,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img src="imagens/medicube9.webp" alt="Medicube PDRN Pink Collagen Gel Mask"></div>
+            <div class="card-info">
+                <h3>Medicube PDRN Pink Collagen Gel Mask</h3>
+                <p class="preco">R$ 119,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img src="imagens/medicube4kit.webp" alt="Medicube Kit PDRN Pink"></div>
+            <div class="card-info">
+                <h3>Medicube Kit PDRN Pink</h3>
+                <p class="preco">R$ 349,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube3.webp" alt="Medicube Deep Vita C Capsule Cream"></div>
+            <div class="card-info">
+                <h3>Medicube Deep Vita C Capsule Cream</h3>
+                <p class="preco">R$ 179,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube5.webp" alt="Medicube Hyaluronic Multi Peptide Serum"></div>
+            <div class="card-info">
+                <h3>Medicube Hyaluronic Multi Peptide Serum</h3>
+                <p class="preco">R$ 169,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube8.webp" alt="Medicube Red Succinic Acid Peeling Pad"></div>
+            <div class="card-info">
+                <h3>Medicube Red Succinic Acid Peeling Pad</h3>
+                <p class="preco">R$ 159,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube7.avif" alt="Medicube Duo PDRN Pink Peptide Serum"></div>
+            <div class="card-info">
+                <h3>Medicube Duo PDRN Pink Peptide Serum</h3>
+                <p class="preco">R$ 339,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube2.webp" alt="Medicube Collagen Jelly Cream"></div>
+            <div class="card-info">
+                <h3>Medicube Collagen Jelly Cream</h3>
+                <p class="preco">R$ 169,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="medicube">
+            <div class="card-foto"><img class="cheia" src="imagens/medicube10.jpg" alt="Medicube Age-R Booster Pro"></div>
+            <div class="card-info">
+                <h3>Medicube Age-R Booster Pro</h3>
+                <p class="preco">R$ 1.299,90</p>
+            </div>
+        </article>
+
+        <!-- Centella -->
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centella2.avif" alt="Centella Hyalu-Cica First Ampoule"></div>
+            <div class="card-info">
+                <h3>Centella Hyalu-Cica First Ampoule</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centella3.avif" alt="Centella Probio-Cica Intensive Ampoule"></div>
+            <div class="card-info">
+                <h3>Centella Probio-Cica Intensive Ampoule</h3>
+                <p class="preco">R$ 149,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centela6.webp" alt="Centella Pads Faciais"></div>
+            <div class="card-info">
+                <h3>Centella Pads Faciais</h3>
+                <p class="preco">R$ 129,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centella8.jpg" alt="Centella Óleo de Limpeza"></div>
+            <div class="card-info">
+                <h3>Centella Óleo de Limpeza</h3>
+                <p class="preco">R$ 119,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centella9.jpg" alt="Centella Espuma de Limpeza Profunda"></div>
+            <div class="card-info">
+                <h3>Centella Espuma de Limpeza Profunda</h3>
+                <p class="preco">R$ 89,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img src="imagens/centella4.jpg" alt="Centella Hyalu-Cica First Ampoule"></div>
+            <div class="card-info">
+                <h3>Centella Hyalu-Cica First Ampoule</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img class="cheia" src="imagens/centella1.webp" alt="Centella Ampoule"></div>
+            <div class="card-info">
+                <h3>Centella Ampoule</h3>
+                <p class="preco">R$ 129,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img class="cheia" src="imagens/centella5.avif" alt="Centella Tone Brightening Capsule Ampoule"></div>
+            <div class="card-info">
+                <h3>Centella Tone Brightening Capsule Ampoule</h3>
+                <p class="preco">R$ 149,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img class="cheia" src="imagens/centela7.webp" alt="Centella Hyalu-Teca Firming Cream"></div>
+            <div class="card-info">
+                <h3>Centella Hyalu-Teca Firming Cream</h3>
+                <p class="preco">R$ 159,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="centella">
+            <div class="card-foto"><img class="cheia" src="imagens/centela10.jpg" alt="Centella Máscara Facial"></div>
+            <div class="card-info">
+                <h3>Centella Máscara Facial</h3>
+                <p class="preco">R$ 24,90</p>
+            </div>
+        </article>
+
+        <!-- Laneige -->
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneige3.jpg" alt="Laneige Water Sleeping Mask EX"></div>
+            <div class="card-info">
+                <h3>Laneige Water Sleeping Mask EX</h3>
+                <p class="preco">R$ 179,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img class="cheia" src="imagens/laneige7.webp" alt="Laneige Lip Sleeping Mask Berry"></div>
+            <div class="card-info">
+                <h3>Laneige Lip Sleeping Mask Berry</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img class="cheia" src="imagens/laneige9.avif" alt="Laneige Lip Sleeping Mask Gummy Bear"></div>
+            <div class="card-info">
+                <h3>Laneige Lip Sleeping Mask Gummy Bear</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img class="cheia" src="imagens/laneige6.webp" alt="Laneige Lip Glowy Balm Vanilla"></div>
+            <div class="card-info">
+                <h3>Laneige Lip Glowy Balm Vanilla</h3>
+                <p class="preco">R$ 99,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneige4.jpeg" alt="Laneige Cream Skin"></div>
+            <div class="card-info">
+                <h3>Laneige Cream Skin</h3>
+                <p class="preco">R$ 189,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneige5.webp" alt="Laneige Kit Lip Glowy Balm"></div>
+            <div class="card-info">
+                <h3>Laneige Kit Lip Glowy Balm</h3>
+                <p class="preco">R$ 199,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneige1.jpg" alt="Laneige Kit para os Lábios"></div>
+            <div class="card-info">
+                <h3>Laneige Kit para os Lábios</h3>
+                <p class="preco">R$ 219,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img class="cheia" src="imagens/lanaige10.webp" alt="Laneige Lip Sleeping Mask Peach Iced Tea"></div>
+            <div class="card-info">
+                <h3>Laneige Lip Sleeping Mask Peach Iced Tea</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneige2.avif" alt="Laneige Lip Sleeping Mask Peach Iced Tea"></div>
+            <div class="card-info">
+                <h3>Laneige Lip Sleeping Mask Peach Iced Tea</h3>
+                <p class="preco">R$ 139,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="laneige">
+            <div class="card-foto"><img src="imagens/laneije8.jpg" alt="Laneige Water Bank Cleanser"></div>
+            <div class="card-info">
+                <h3>Laneige Water Bank Cleanser</h3>
+                <p class="preco">R$ 149,90</p>
+            </div>
+        </article>
+
+        <!-- Kokeshi -->
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi9.webp" alt="Kokeshi Creme Facial Pele de Porcelana"></div>
+            <div class="card-info">
+                <h3>Kokeshi Creme Facial Pele de Porcelana</h3>
+                <p class="preco">R$ 49,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi2.webp" alt="Kokeshi Creme Gel Chuva de Ozônio"></div>
+            <div class="card-info">
+                <h3>Kokeshi Creme Gel Chuva de Ozônio</h3>
+                <p class="preco">R$ 39,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi3.webp" alt="Kokeshi Creme Gel Pele Plena"></div>
+            <div class="card-info">
+                <h3>Kokeshi Creme Gel Pele Plena</h3>
+                <p class="preco">R$ 39,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi4.webp" alt="Kokeshi Creme Gel Gota de Colágeno"></div>
+            <div class="card-info">
+                <h3>Kokeshi Creme Gel Gota de Colágeno</h3>
+                <p class="preco">R$ 39,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi7.webp" alt="Kokeshi Protetor em Bastão Sunshine FPS 60"></div>
+            <div class="card-info">
+                <h3>Kokeshi Protetor em Bastão Sunshine FPS 60</h3>
+                <p class="preco">R$ 69,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi5.webp" alt="Kokeshi Máscara Facial Niacinamida"></div>
+            <div class="card-info">
+                <h3>Kokeshi Máscara Facial Niacinamida</h3>
+                <p class="preco">R$ 44,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi1.webp" alt="Kokeshi Kit Rotina Completa"></div>
+            <div class="card-info">
+                <h3>Kokeshi Kit Rotina Completa</h3>
+                <p class="preco">R$ 189,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi10.webp" alt="Kokeshi Duo Pele de Porcelana + Olhos de Gueixa"></div>
+            <div class="card-info">
+                <h3>Kokeshi Duo Pele de Porcelana + Olhos de Gueixa</h3>
+                <p class="preco">R$ 79,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi6.webp" alt="Kokeshi Sabonete Facial Pele de Porcelana"></div>
+            <div class="card-info">
+                <h3>Kokeshi Sabonete Facial Pele de Porcelana</h3>
+                <p class="preco">R$ 39,90</p>
+            </div>
+        </article>
+
+        <article class="card" data-marca="kokeshi">
+            <div class="card-foto"><img src="imagens/kokeshi8.webp" alt="Kokeshi Duo Olhos de Gueixa + Rosa Mosqueta"></div>
+            <div class="card-info">
+                <h3>Kokeshi Duo Olhos de Gueixa + Rosa Mosqueta</h3>
+                <p class="preco">R$ 69,90</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- RODAPÉ -->
+<footer class="rodape" id="rodape">
+
+    <div class="container rodape-grade">
+
+        <div class="newsletter">
+            <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+        </div>
+
+        <div>
+            <h4>Marcas</h4>
+            <a href="produtos.html?marca=medicube">Medicube</a>
+            <a href="produtos.html?marca=centella">Centella</a>
+            <a href="produtos.html?marca=laneige">Laneige</a>
+            <a href="produtos.html?marca=kokeshi">Kokeshi</a>
+        </div>
+
+        <div>
+            <h4>No site</h4>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Todos os produtos</a>
+            <a href="rotina.html">Etapas da rotina</a>
+            <a href="marca.html">Sobre a marca</a>
+        </div>
+
+    </div>
+
+
+    <p class="marca-dagua" aria-hidden="true">velora</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Sua rotina</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ÍCONES (usados com <use href="#nome">) -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite">
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+
+
+<!-- CABEÇALHO -->
+<div class="topo">
+
+    <header class="header container">
+
+        <button class="botao-menu" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="icone"><use href="#i-menu"/></svg>
+        </button>
+
+        <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+
+        <nav class="navbar">
+            <a href="index.html#favoritos">Favoritos</a>
+            <a href="produtos.html">Todos os produtos</a>
+            <a href="rotina.html" class="destaque">Etapas da rotina</a>
+            <a href="index.html#tipos-de-pele">Tipos de pele</a>
+            <a href="index.html#marcas">Marcas</a>
+            <a href="marca.html">Sobre a marca</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="produtos.html#busca" aria-label="Pesquisar"><svg class="icone"><use href="#i-lupa"/></svg></a>        </div>
+
+    </header>
+
+</div>
+
+
+<main>
+
+<section class="container questionario">
+
+    <h1>Descubra sua rotina</h1>
+    <p class="subtitulo">Responda 4 perguntas rápidas e veja a nossa recomendação.</p>
+
+    <!-- PERGUNTAS -->
+    <form id="form-quiz">
+
+        <fieldset>
+            <legend>1. Como é a sua pele?</legend>
+            <label><input type="radio" name="pele" value="oleosa"> Oleosa</label>
+            <label><input type="radio" name="pele" value="seca"> Seca</label>
+            <label><input type="radio" name="pele" value="mista"> Mista</label>
+            <label><input type="radio" name="pele" value="sensivel"> Sensível</label>
+            <label><input type="radio" name="pele" value="acneica"> Acneica</label>
+            <label><input type="radio" name="pele" value="normal"> Normal</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. Quantas vezes por dia você lava o rosto?</legend>
+            <label><input type="radio" name="limpeza" value="nenhuma"> Quase nunca</label>
+            <label><input type="radio" name="limpeza" value="uma"> Uma vez</label>
+            <label><input type="radio" name="limpeza" value="duas"> Duas vezes</label>
+            <label><input type="radio" name="limpeza" value="mais"> Três ou mais</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Você usa protetor solar?</legend>
+            <label><input type="radio" name="protetor" value="todos-os-dias"> Todos os dias</label>
+            <label><input type="radio" name="protetor" value="as-vezes"> Às vezes</label>
+            <label><input type="radio" name="protetor" value="nunca"> Nunca</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>4. O que você mais quer cuidar na sua pele?</legend>
+            <label><input type="radio" name="objetivo" value="hidratacao"> Hidratação</label>
+            <label><input type="radio" name="objetivo" value="oleosidade"> Oleosidade</label>
+            <label><input type="radio" name="objetivo" value="manchas"> Manchas</label>
+            <label><input type="radio" name="objetivo" value="acne"> Acne</label>
+        </fieldset>
+
+        <p class="aviso-quiz" role="alert" hidden>Responda todas as perguntas para ver o resultado.</p>
+
+        <button type="submit" class="botao-quiz">Ver recomendação</button>
+
+    </form>
+
+    <!-- RESULTADO (o mesmo produto para todas as respostas) -->
+    <div class="resultado" tabindex="-1" hidden>
+
+        <img src="imagens/centella2.avif" alt="Centella Hyalu-Cica First Ampoule">
+
+        <div>
+            <p class="sobretitulo">Recomendamos para você</p>
+            <h2>Centella Hyalu-Cica First Ampoule</h2>
+            <p>Uma ampola de textura leve, com centella asiática, para acrescentar hidratação à sua rotina.</p>
+            <p class="preco">R$ 139,90</p>
+
+            <div class="resultado-botoes">
+                <a href="produtos.html?marca=centella" class="botao-quiz">Ver produto</a>
+                <button type="button" class="botao-refazer">Refazer o teste</button>
+            </div>
+
+            <small>Sugestão ilustrativa. Ela não substitui a avaliação de um dermatologista.</small>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- RODAPÉ -->
+<footer class="rodape" id="rodape">
+
+    <div class="container rodape-grade">
+
+        <div class="newsletter">
+            <a href="index.html" class="logo">VELORA<small>k-beauty</small></a>
+        </div>
+
+        <div>
+            <h4>Marcas</h4>
+            <a href="produtos.html?marca=medicube">Medicube</a>
+            <a href="produtos.html?marca=centella">Centella</a>
+            <a href="produtos.html?marca=laneige">Laneige</a>
+            <a href="produtos.html?marca=kokeshi">Kokeshi</a>
+        </div>
+
+        <div>
+            <h4>No site</h4>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Todos os produtos</a>
+            <a href="rotina.html">Etapas da rotina</a>
+            <a href="marca.html">Sobre a marca</a>
+        </div>
+
+    </div>
+
+
+    <p class="marca-dagua" aria-hidden="true">velora</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
